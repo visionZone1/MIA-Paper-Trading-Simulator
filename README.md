@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36924737/README.md)
 # MIA — Market Intelligence Academy
 
 A browser-deployable, educational historical-market dashboard.
